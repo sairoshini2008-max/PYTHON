@@ -4,7 +4,7 @@ def fact(n):
     else:
         return n*fact(n-1)
 n=int(input("enter a number: "))
-if(n>0):
+if(n>=0):
     x=fact(n)
     print("factorial of ",n,"is ",x)
 else:
